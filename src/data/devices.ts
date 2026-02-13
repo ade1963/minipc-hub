@@ -5,7 +5,7 @@ export const seedDevices: Device[] = [
     id: 'beelink-ser5',
     name: 'Beelink SER5',
     brand: 'Beelink',
-    image: '/images/beelink-ser5.svg',
+    image: import.meta.env.BASE_URL + 'images/beelink-ser5.svg',
     price: 289,
     description: 'Compact AMD-powered mini PC ideal for everyday computing, light gaming, and home office setups. Features efficient Ryzen 5 processing in a palm-sized form factor.',
     featureValues: {
@@ -33,7 +33,7 @@ export const seedDevices: Device[] = [
     id: 'minisforum-um790-pro',
     name: 'Minisforum UM790 Pro',
     brand: 'Minisforum',
-    image: '/images/minisforum-um790-pro.svg',
+    image: import.meta.env.BASE_URL + 'images/minisforum-um790-pro.svg',
     price: 589,
     description: 'High-performance mini PC featuring AMD Ryzen 9 7940HS with Radeon 780M integrated graphics. Excellent for development, content creation, and demanding workloads.',
     featureValues: {

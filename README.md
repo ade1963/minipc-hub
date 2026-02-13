@@ -1,73 +1,127 @@
-# React + TypeScript + Vite
+# MiniPC Hub
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Browse, compare, and discuss mini PCs** — a fully featured frontend web application built entirely by AI.
 
-Currently, two official plugins are available:
+**Live Demo:** [https://ade1963.github.io/minipc-hub/](https://ade1963.github.io/minipc-hub/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## What is MiniPC Hub?
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+MiniPC Hub is a premium-looking web application for hardware enthusiasts, reviewers, and buyers who want to:
 
-## Expanding the ESLint configuration
+- **Browse** a catalog of mini PCs with detailed specs, filtering, and sorting
+- **Compare** up to 4 devices side-by-side with diff highlighting
+- **Discuss** devices and topics in a community forum with markdown support
+- **Manage** dynamic feature definitions that propagate across all views
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+It's a frontend-only app — no backend, no database. All data lives in the browser (in-memory store with sessionStorage persistence) with simulated network latency for realistic UX.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Screenshots
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+| Catalog | Compare | Themes |
+|---------|---------|--------|
+| Grid/list views with filters | Side-by-side diff table | Discussion threads |
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Features
+
+- Device catalog with grid/list views, filtering by specs, and sorting
+- Detailed device pages with grouped specifications
+- Side-by-side comparison table (up to 4 devices) with green/red diff coloring
+- Community discussion themes with tag filtering
+- Markdown editor with live preview, toolbar, and character counter
+- Comment system with emoji reactions and file attachments
+- Dynamic feature system — CRUD features that instantly propagate across all UI
+- Three user personas with role-based UI (admin, power user, guest)
+- Dark/light theme with smooth 300ms transitions
+- Compact/comfortable density modes
+- Animation toggle for accessibility
+- Skeleton loading, empty, and error states on every screen
+- Mobile-first responsive design with bottom navigation
+- Global search across devices and threads
+
+## Tech Stack
+
+| Layer | Technology |
+|-------|-----------|
+| Framework | React 19 |
+| Language | TypeScript 5.9 |
+| Build Tool | Vite 7 |
+| Styling | Tailwind CSS 4 |
+| State Management | Zustand |
+| Routing | React Router 7 |
+| UI Primitives | Radix UI + shadcn/ui |
+| Icons | Lucide React |
+| Markdown | react-markdown |
+| Dates | date-fns |
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js 18+ and npm
+
+### Install & Run
+
+```bash
+git clone https://github.com/ade1963/minipc-hub.git
+cd minipc-hub
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Open [http://localhost:5173](http://localhost:5173) in your browser.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### Build for Production
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm run build
+npm run preview   # preview the production build locally
 ```
+
+## Project Structure
+
+```
+src/
+  components/
+    layout/       AppShell, TopNav, BottomNav, CompareTray
+    devices/      DeviceCard, AddDeviceDialog, QuickSpecsDrawer, DeviceEditDrawer
+    threads/      MarkdownEditor, CommentCard, ReactionPicker
+    settings/     FeatureManagerPanel, PreferencesPanel, DeveloperPanel, ActivityPanel
+    shared/       EmptyState, ErrorState, SkeletonCard
+    ui/           Radix/shadcn primitives (button, dialog, sheet, etc.)
+  pages/          CatalogPage, DevicePage, ComparePage, ThemesPage, ThreadPage, SettingsPage, AboutPage
+  store/          Zustand stores (devices, features, compare, comments, themes, users, UI)
+  data/           Seed data (devices, features, threads, users)
+  hooks/          useSimulatedQuery, useToast
+  types/          TypeScript type definitions
+```
+
+## Deployment
+
+This app deploys automatically to GitHub Pages via GitHub Actions on every push to `main`.
+
+For detailed instructions on deploying to other free platforms (Vercel, Netlify, Cloudflare Pages, Render, Surge.sh), see [HOSTING.md](HOSTING.md).
+
+## AI-Generated Project
+
+This entire project was generated by **Claude** (Anthropic's AI assistant) using **Claude Code** — an agentic coding tool. No lines of code were written by a human.
+
+| Metric | Value |
+|--------|-------|
+| Lines of code (source) | ~4,800 |
+| Total files | 61 source files |
+| AI tokens used (est.) | ~200,000 |
+| Human equivalent | ~15–20 man-days |
+
+See the [About page](https://ade1963.github.io/minipc-hub/#/about) in the app for a full breakdown.
+
+## License
+
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+
+You are free to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of this software without restriction.
+
+---
+
+Built with [Claude Code](https://claude.ai/code) by Anthropic
