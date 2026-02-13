@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="100%" stop-color="#dcfce7"/>
+    </linearGradient>
+    <linearGradient id="bodyGrad2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="topShine2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="crownGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#eab308"/>
+    </linearGradient>
+    <filter id="shadow2">
+      <feDropShadow dx="0" dy="5" stdDeviation="10" flood-color="#0f2b1a" flood-opacity="0.18"/>
+    </filter>
+    <filter id="glow2">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="fireGlow">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="640" height="280" rx="12" fill="url(#bg2)"/>
+
+  <!-- Desk -->
+  <rect x="0" y="225" width="640" height="55" fill="#d1fae5" opacity="0.4"/>
+  <line x1="0" y1="225" x2="640" y2="225" stroke="#a7f3d0" stroke-width="1"/>
+
+  <!-- Shadow -->
+  <ellipse cx="320" cy="223" rx="155" ry="16" fill="#6ee7b7" opacity="0.2"/>
+
+  <!-- === MAIN BODY (slightly bigger than SER5) === -->
+  <g filter="url(#shadow2)">
+    <rect x="185" y="118" width="270" height="105" rx="18" fill="url(#bodyGrad2)" stroke="#020617" stroke-width="2.5"/>
+    <rect x="185" y="106" width="270" height="20" rx="12" fill="url(#topShine2)" stroke="#020617" stroke-width="2"/>
+  </g>
+
+  <!-- Premium heat fins -->
+  <g fill="#475569" opacity="0.5">
+    <rect x="210" y="109" width="3" height="7" rx="1"/>
+    <rect x="220" y="109" width="3" height="7" rx="1"/>
+    <rect x="230" y="109" width="3" height="7" rx="1"/>
+    <rect x="240" y="109" width="3" height="7" rx="1"/>
+    <rect x="250" y="109" width="3" height="7" rx="1"/>
+    <rect x="260" y="109" width="3" height="7" rx="1"/>
+    <rect x="270" y="109" width="3" height="7" rx="1"/>
+    <rect x="280" y="109" width="3" height="7" rx="1"/>
+    <rect x="290" y="109" width="3" height="7" rx="1"/>
+    <rect x="300" y="109" width="3" height="7" rx="1"/>
+    <rect x="310" y="109" width="3" height="7" rx="1"/>
+    <rect x="320" y="109" width="3" height="7" rx="1"/>
+    <rect x="330" y="109" width="3" height="7" rx="1"/>
+    <rect x="340" y="109" width="3" height="7" rx="1"/>
+    <rect x="350" y="109" width="3" height="7" rx="1"/>
+    <rect x="360" y="109" width="3" height="7" rx="1"/>
+    <rect x="370" y="109" width="3" height="7" rx="1"/>
+    <rect x="380" y="109" width="3" height="7" rx="1"/>
+    <rect x="390" y="109" width="3" height="7" rx="1"/>
+    <rect x="400" y="109" width="3" height="7" rx="1"/>
+    <rect x="410" y="109" width="3" height="7" rx="1"/>
+    <rect x="420" y="109" width="3" height="7" rx="1"/>
+    <rect x="430" y="109" width="3" height="7" rx="1"/>
+  </g>
+
+  <!-- SUNGLASSES (cool factor) -->
+  <!-- Left lens -->
+  <rect x="230" y="148" width="62" height="26" rx="13" fill="#020617" stroke="#60a5fa" stroke-width="2.5"/>
+  <rect x="240" y="153" width="14" height="4" rx="2" fill="#3b82f6" opacity="0.5"/>
+  <!-- Right lens -->
+  <rect x="348" y="148" width="62" height="26" rx="13" fill="#020617" stroke="#60a5fa" stroke-width="2.5"/>
+  <rect x="358" y="153" width="14" height="4" rx="2" fill="#3b82f6" opacity="0.5"/>
+  <!-- Bridge -->
+  <path d="M292 161 Q320 154 348 161" fill="none" stroke="#60a5fa" stroke-width="2.5"/>
+  <!-- Temple arms going to sides -->
+  <line x1="230" y1="158" x2="210" y2="155" stroke="#60a5fa" stroke-width="2"/>
+  <line x1="410" y1="158" x2="430" y2="155" stroke="#60a5fa" stroke-width="2"/>
+
+  <!-- Confident smirk -->
+  <path d="M280 195 Q310 208 355 192" fill="none" stroke="#60a5fa" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Tooth sparkle -->
+  <rect x="310" y="196" width="6" height="5" rx="2" fill="white" opacity="0.7"/>
+
+  <!-- RGB Power LED -->
+  <circle cx="320" cy="214" r="4" filter="url(#glow2)">
+    <animate attributeName="fill" values="#a855f7;#3b82f6;#06b6d4;#10b981;#eab308;#f97316;#ef4444;#a855f7" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Feet -->
+  <rect x="215" y="223" width="35" height="8" rx="4" fill="#334155"/>
+  <rect x="390" y="223" width="35" height="8" rx="4" fill="#334155"/>
+
+  <!-- === CROWN === -->
+  <g transform="translate(320, 75)">
+    <polygon points="0,-28 -35,8 -22,8 -22,-6 -10,8 0,-12 10,8 22,-6 22,8 35,8" fill="url(#crownGold)" stroke="#a16207" stroke-width="1.5" stroke-linejoin="round"/>
+    <circle cx="0" cy="-15" r="5" fill="#ef4444" stroke="#dc2626" stroke-width="1"/>
+    <circle cx="-22" cy="0" r="3.5" fill="#3b82f6" stroke="#2563eb" stroke-width="0.8"/>
+    <circle cx="22" cy="0" r="3.5" fill="#22c55e" stroke="#16a34a" stroke-width="0.8"/>
+  </g>
+
+  <!-- === MUSCULAR ARMS === -->
+  <!-- Left arm flexing -->
+  <g transform="translate(165, 168)">
+    <path d="M20 30 C10 20, -5 15, 0 0 C3 -10, 12 -22, 22 -28 C30 -32, 30 -20, 26 -12 C23 -5, 22 5, 20 12" fill="#475569" stroke="#334155" stroke-width="2.5" stroke-linejoin="round"/>
+    <ellipse cx="14" cy="-12" rx="12" ry="9" fill="#475569" stroke="#334155" stroke-width="2"/>
+    <!-- Muscle line -->
+    <path d="M10 -8 Q14 -16 18 -8" fill="none" stroke="#334155" stroke-width="1" opacity="0.5"/>
+  </g>
+  <!-- Right arm -->
+  <g transform="translate(475, 168) scale(-1,1) translate(-40,0)">
+    <path d="M20 30 C10 20, -5 15, 0 0 C3 -10, 12 -22, 22 -28 C30 -32, 30 -20, 26 -12 C23 -5, 22 5, 20 12" fill="#475569" stroke="#334155" stroke-width="2.5" stroke-linejoin="round"/>
+    <ellipse cx="14" cy="-12" rx="12" ry="9" fill="#475569" stroke="#334155" stroke-width="2"/>
+    <path d="M10 -8 Q14 -16 18 -8" fill="none" stroke="#334155" stroke-width="1" opacity="0.5"/>
+  </g>
+
+  <!-- === FIRE EXHAUST (it's powerful!) === -->
+  <g filter="url(#fireGlow)">
+    <!-- Left flames -->
+    <g transform="translate(160, 185)" opacity="0.8">
+      <path d="M0 5 Q-6 -8 -2 -22 Q1 -32 -5 -42" fill="none" stroke="#f97316" stroke-width="4" stroke-linecap="round">
+        <animate attributeName="d" values="M0 5 Q-6 -8 -2 -22 Q1 -32 -5 -42;M0 5 Q-8 -5 -3 -20 Q0 -35 -7 -45;M0 5 Q-6 -8 -2 -22 Q1 -32 -5 -42" dur="0.6s" repeatCount="indefinite"/>
+      </path>
+      <path d="M-6 8 Q-14 -5 -9 -18 Q-4 -28 -11 -36" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round">
+        <animate attributeName="d" values="M-6 8 Q-14 -5 -9 -18 Q-4 -28 -11 -36;M-6 8 Q-12 -8 -7 -20 Q-3 -30 -9 -38;M-6 8 Q-14 -5 -9 -18 Q-4 -28 -11 -36" dur="0.8s" repeatCount="indefinite"/>
+      </path>
+      <path d="M-10 12 Q-16 2 -13 -8" fill="none" stroke="#fde047" stroke-width="1.5" stroke-linecap="round" opacity="0.6">
+        <animate attributeName="opacity" values="0.6;0.2;0.6" dur="0.5s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <!-- Right flames -->
+    <g transform="translate(480, 185) scale(-1,1)" opacity="0.8">
+      <path d="M0 5 Q-6 -8 -2 -22 Q1 -32 -5 -42" fill="none" stroke="#f97316" stroke-width="4" stroke-linecap="round">
+        <animate attributeName="d" values="M0 5 Q-6 -8 -2 -22 Q1 -32 -5 -42;M0 5 Q-8 -5 -3 -20 Q0 -35 -7 -45;M0 5 Q-6 -8 -2 -22 Q1 -32 -5 -42" dur="0.7s" repeatCount="indefinite"/>
+      </path>
+      <path d="M-6 8 Q-14 -5 -9 -18 Q-4 -28 -11 -36" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round">
+        <animate attributeName="d" values="M-6 8 Q-14 -5 -9 -18 Q-4 -28 -11 -36;M-6 8 Q-12 -8 -7 -20 Q-3 -30 -9 -38;M-6 8 Q-14 -5 -9 -18 Q-4 -28 -11 -36" dur="0.9s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </g>
+
+  <!-- === SPEECH BUBBLE === -->
+  <g transform="translate(545, 100)">
+    <rect x="-50" y="-28" width="100" height="48" rx="14" fill="white" stroke="#d1d5db" stroke-width="2"/>
+    <polygon points="-20,20 -35,38 -10,20" fill="white" stroke="#d1d5db" stroke-width="2"/>
+    <rect x="-50" y="10" width="35" height="14" fill="white"/>
+    <text x="0" y="-6" text-anchor="middle" font-family="system-ui" font-size="15" font-weight="bold" fill="#0f172a">I'm PRO</text>
+    <text x="0" y="12" text-anchor="middle" font-family="system-ui" font-size="10" fill="#64748b">deal with it</text>
+  </g>
+
+  <!-- Performance sparks -->
+  <g fill="none" stroke="#eab308" stroke-width="1.5" stroke-linecap="round" opacity="0.5">
+    <path d="M130 130 L122 122 M130 130 L125 133 M130 130 L133 124"/>
+    <path d="M510 130 L518 122 M510 130 L515 133 M510 130 L507 124"/>
+  </g>
+
+  <!-- Speed lines behind (it's fast!) -->
+  <g stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" opacity="0.2">
+    <line x1="60" y1="155" x2="110" y2="155"/>
+    <line x1="40" y1="170" x2="100" y2="170"/>
+    <line x1="55" y1="185" x2="105" y2="185"/>
+    <line x1="530" y1="155" x2="580" y2="155"/>
+    <line x1="540" y1="170" x2="600" y2="170"/>
+    <line x1="535" y1="185" x2="585" y2="185"/>
+  </g>
+
+  <!-- Lightning bolts (POWER) -->
+  <g fill="#eab308" opacity="0.5">
+    <polygon points="90,95 82,115 92,112 85,135 98,108 88,111" />
+    <polygon points="550,90 542,110 552,107 545,130 558,103 548,106" />
+  </g>
+</svg>

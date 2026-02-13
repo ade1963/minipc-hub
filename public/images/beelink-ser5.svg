@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280">
+  <!-- Sky background with subtle gradient -->
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="bodyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4b5563"/>
+      <stop offset="100%" stop-color="#1f2937"/>
+    </linearGradient>
+    <linearGradient id="topShine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6b7280"/>
+      <stop offset="100%" stop-color="#4b5563"/>
+    </linearGradient>
+    <filter id="shadow1">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#1e3a5f" flood-opacity="0.15"/>
+    </filter>
+    <filter id="glow1">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="640" height="280" rx="12" fill="url(#bg1)"/>
+
+  <!-- Desk/surface -->
+  <rect x="0" y="220" width="640" height="60" rx="0" fill="#e2e8f0" opacity="0.5"/>
+  <line x1="0" y1="220" x2="640" y2="220" stroke="#cbd5e1" stroke-width="1"/>
+
+  <!-- Shadow under PC -->
+  <ellipse cx="320" cy="218" rx="140" ry="14" fill="#94a3b8" opacity="0.25"/>
+
+  <!-- === MAIN BODY === -->
+  <g filter="url(#shadow1)">
+    <!-- Body -->
+    <rect x="200" y="120" width="240" height="95" rx="16" fill="url(#bodyGrad)" stroke="#111827" stroke-width="2"/>
+    <!-- Top surface 3D -->
+    <rect x="200" y="110" width="240" height="18" rx="10" fill="url(#topShine)" stroke="#111827" stroke-width="1.5"/>
+  </g>
+
+  <!-- Vent holes on top -->
+  <g fill="#374151" opacity="0.5">
+    <rect x="240" y="114" width="16" height="2" rx="1"/>
+    <rect x="264" y="114" width="16" height="2" rx="1"/>
+    <rect x="288" y="114" width="16" height="2" rx="1"/>
+    <rect x="312" y="114" width="16" height="2" rx="1"/>
+    <rect x="336" y="114" width="16" height="2" rx="1"/>
+    <rect x="360" y="114" width="16" height="2" rx="1"/>
+    <rect x="384" y="114" width="16" height="2" rx="1"/>
+  </g>
+
+  <!-- Cute face -->
+  <!-- Left eye - big and expressive -->
+  <circle cx="280" cy="158" r="16" fill="#1e293b"/>
+  <circle cx="280" cy="158" r="13" fill="#3b82f6"/>
+  <circle cx="280" cy="155" r="8" fill="#1e293b"/>
+  <circle cx="276" cy="151" r="4" fill="white"/>
+  <circle cx="283" cy="158" r="2" fill="white" opacity="0.5"/>
+
+  <!-- Right eye -->
+  <circle cx="360" cy="158" r="16" fill="#1e293b"/>
+  <circle cx="360" cy="158" r="13" fill="#3b82f6"/>
+  <circle cx="360" cy="155" r="8" fill="#1e293b"/>
+  <circle cx="356" cy="151" r="4" fill="white"/>
+  <circle cx="363" cy="158" r="2" fill="white" opacity="0.5"/>
+
+  <!-- Happy wide smile -->
+  <path d="M290 185 Q320 205 350 185" fill="none" stroke="#60a5fa" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Rosy cheeks -->
+  <ellipse cx="258" cy="178" rx="12" ry="7" fill="#fb7185" opacity="0.25"/>
+  <ellipse cx="382" cy="178" rx="12" ry="7" fill="#fb7185" opacity="0.25"/>
+
+  <!-- Tiny nose -->
+  <circle cx="320" cy="172" r="3" fill="#6b7280" opacity="0.4"/>
+
+  <!-- Power LED -->
+  <circle cx="320" cy="205" r="3.5" fill="#34d399" filter="url(#glow1)">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Feet -->
+  <rect x="230" y="215" width="30" height="7" rx="3.5" fill="#4b5563"/>
+  <rect x="380" y="215" width="30" height="7" rx="3.5" fill="#4b5563"/>
+
+  <!-- === BEE WINGS (it's BEElink!) === -->
+  <!-- Left wing pair -->
+  <ellipse cx="185" cy="135" rx="28" ry="16" fill="#fbbf24" opacity="0.4" transform="rotate(-15 185 135)"/>
+  <ellipse cx="175" cy="118" rx="22" ry="12" fill="#fbbf24" opacity="0.3" transform="rotate(-30 175 118)"/>
+  <!-- Right wing pair -->
+  <ellipse cx="455" cy="135" rx="28" ry="16" fill="#fbbf24" opacity="0.4" transform="rotate(15 455 135)"/>
+  <ellipse cx="465" cy="118" rx="22" ry="12" fill="#fbbf24" opacity="0.3" transform="rotate(30 465 118)"/>
+  <!-- Wing motion lines -->
+  <g stroke="#fbbf24" stroke-width="1" opacity="0.3" stroke-linecap="round">
+    <line x1="160" y1="108" x2="150" y2="100"/>
+    <line x1="168" y1="103" x2="162" y2="93"/>
+    <line x1="480" y1="108" x2="490" y2="100"/>
+    <line x1="472" y1="103" x2="478" y2="93"/>
+  </g>
+
+  <!-- Bee stripes on body -->
+  <rect x="200" y="196" width="240" height="4" rx="2" fill="#fbbf24" opacity="0.2"/>
+  <rect x="200" y="203" width="240" height="3" rx="1.5" fill="#fbbf24" opacity="0.15"/>
+
+  <!-- Tiny bee antenna -->
+  <g stroke="#fbbf24" stroke-width="2" fill="#fbbf24" stroke-linecap="round">
+    <path d="M290 112 Q285 90 275 85" fill="none"/>
+    <circle cx="274" cy="84" r="4" stroke="none"/>
+    <path d="M350 112 Q355 90 365 85" fill="none"/>
+    <circle cx="366" cy="84" r="4" stroke="none"/>
+  </g>
+
+  <!-- === SCENE ELEMENTS === -->
+
+  <!-- Wifi signals on right -->
+  <g transform="translate(480, 150)" fill="none" stroke="#93c5fd" stroke-width="2" stroke-linecap="round">
+    <path d="M0 0 Q6 -12 0 -22" opacity="0.3"/>
+    <path d="M6 4 Q14 -12 6 -28" opacity="0.5"/>
+    <path d="M12 8 Q22 -12 12 -34" opacity="0.7"/>
+  </g>
+
+  <!-- Money/budget thought bubble on left -->
+  <g transform="translate(95, 105)">
+    <ellipse rx="38" ry="28" fill="white" stroke="#e2e8f0" stroke-width="2"/>
+    <circle cx="-25" cy="30" r="6" fill="white" stroke="#e2e8f0" stroke-width="1.5"/>
+    <circle cx="-32" cy="42" r="3.5" fill="white" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="0" y="-3" text-anchor="middle" font-family="system-ui" font-size="13" fill="#6b7280">budget</text>
+    <text x="0" y="14" text-anchor="middle" font-family="system-ui" font-size="18" font-weight="bold" fill="#22c55e">king!</text>
+  </g>
+
+  <!-- Tiny floating hearts (it's lovable) -->
+  <g fill="#fb7185" opacity="0.4">
+    <text x="510" y="120" font-size="16">&#x2665;</text>
+    <text x="530" y="105" font-size="11">&#x2665;</text>
+    <text x="120" y="170" font-size="12">&#x2665;</text>
+  </g>
+
+  <!-- Sparkles -->
+  <g fill="#fbbf24" opacity="0.6">
+    <text x="170" y="95" font-size="14">&#x2728;</text>
+    <text x="460" y="95" font-size="14">&#x2728;</text>
+  </g>
+</svg>
